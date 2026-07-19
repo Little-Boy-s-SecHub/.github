@@ -21,7 +21,7 @@ Learning web application security shouldn't stop at reading theory. SecHub pairs
  
 SecHub runs as four cooperating layers: client, edge/application, data + lab runtime, and external services, plus a separate CI/CD pipeline that ships each layer independently.
  
-[![System Design](https://github.com/Little-Boy-s-SecHub/.github/raw/main/profile/system_design.png)](/Little-Boy-s-SecHub/.github/blob/main/profile/system_design.png)
+[![System Design](https://github.com/Little-Boy-s-SecHub/.github/raw/main/profile/system_design.png)](https://github.com/Little-Boy-s-SecHub/.github/blob/main/profile/system_design.png)
  
 ### 1. Client
  
