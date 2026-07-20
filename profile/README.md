@@ -42,7 +42,7 @@ The platform is designed around a continuous learning loop:
 
 The production topology is split across the Vercel frontend, the public API edge, the Spring Boot application on a VPS, PostgreSQL, isolated lab runtimes, and external content and AI services.
 
-![SecHub production system design](./system_design.png)
+![SecHub production system design](./sechub-system-design.png)
 
 ### Production Request Path
 
